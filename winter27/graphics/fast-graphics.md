@@ -10,7 +10,7 @@ Refer to the [General rules](../general.md) with the following additions:
 - The image resolution must be 1920x1080.
 - Submit a version of the final image with no visible signature, using `_nosig` in its filename. Entries without an unsigned version will be disqualified.
 - You have 1.5 hours to complete the picture and must submit it by the competition deadline.
-- The picture must follow the theme and contain a specific graphical element. Both will be announced in the Partyman news at [scene.assembly.org](https://scene.assembly.org/) at the start of the 1.5-hour competition period.
+- The picture must follow the theme and contain a specific graphical element. Both will be announced in the Partyman news at [compo.assembly.party](https://compo.assembly.party/) at the start of the 1.5-hour competition period.
 - No intermediate stages are required.
 - Clear rule violations result in disqualification; resubmission will not be requested.
 - Entries are presented anonymously until voting has closed. Do not put an artist or group name in the title, filename, technical details, or submission notes.
