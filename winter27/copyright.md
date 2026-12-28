@@ -1,6 +1,6 @@
 ## On Copyright
 
-Every year a few entries run into copyright trouble, almost always by accident. This section explains where the line is. If your case is not covered, ask before the deadline at <compo-contact@assembly.org> or on the #demoscene channel of the Assembly Discord server. Asking is free.
+Every year a few entries run into copyright trouble, almost always by accident. This section explains where the line is. If your case is not covered, ask before the deadline at <compo-contact@assembly.party> or on the #demoscene channel of the Assembly Discord server. Asking is free.
 
 **Why we are strict.** Assembly pays real prize money, entries are recorded and stay online for years, and Finnish law has no "fair use". A detail that passes unnoticed during the compo is still searchable a decade later. The burden of proof is on you: if we have to ask, you need to show where the material came from and what allows you to use it. An entry we cannot clear is not shown.
 
