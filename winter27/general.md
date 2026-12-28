@@ -1,6 +1,6 @@
 # General rules
 
-These general rules apply to all competitions. Compo-specific rules override them where applicable. If in doubt, contact CompoCrew at <compo-contact@assembly.org> or on the #demoscene channel of the Assembly Discord server. 
+These general rules apply to all competitions. Compo-specific rules override them where applicable. If in doubt, contact CompoCrew at <compo-contact@assembly.party> or on the #demoscene channel of the Assembly Discord server. 
 
 - Entries are submitted at [compo.assembly.party](https://compo.assembly.party/), which is published approximately two weeks before the event. CompoCrew announces updates about the competitions on that platform and you can also find the [full schedule of deadlines and juries](https://compo.assembly.party/event/timetable/). All deadlines are hard: make sure to submit your entry, provide the required information and upload the files in time before the deadline - contact the organizer if you're stuck.
 - Whether remote entries are allowed depends on the specific competition's rules. A ticket is not required for a remote entry but is required to vote.
